@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Computer Science Club</title>
+</head>
+
+<body>
+
+    <!-- About the Club -->
+    <header>
+        <h1>Student Computer Science Club</h1>
+        <p>Learn. Build. Connect.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>About the Club</h2>
+
+            <h3>Who We Are</h3>
+            <p>
+                The Student Computer Science Club is a place for students who are
+                interested in computers, programming, technology, and software
+                development. Members can work on projects, learn new skills,
+                and meet other students with similar interests.
+            </p>
+
+            <h3>What We Do</h3>
+            <ul>
+                <li>Work on programming projects</li>
+                <li>Learn new programming languages</li>
+                <li>Participate in coding competitions</li>
+            </ul>
+
+            <h3>Club Goals</h3>
+            <ol>
+                <li>Help students improve their programming skills.</li>
+                <li>Give students experience working on real projects.</li>
+                <li>Connect students with other people in technology.</li>
+            </ol>
+        </section>
+
+
+        <!-- Club Schedule -->
+        <section>
+            <h2>Club Schedule</h2>
+
+            <table border="1">
+                <caption>Fall Semester Club Schedule</caption>
+
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                        <th>Activity</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>6:00 PM</td>
+                        <td>Programming Workshop</td>
+                        <td>Koch</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>6:00 PM</td>
+                        <td>Club Meeting</td>
+                        <td>Room 267</td>
+                    </tr>
+
+                    <tr>
+                        <td>Thursday</td>
+                        <td>7:00 PM</td>
+                        <td>Project Night</td>
+                        <td>Koch</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- Join the Club -->
+        <section>
+            <h2>Join the Club</h2>
+
+            <p>
+                Interested in joining? Fill out the registration form below.
+                You do not need previous programming experience to join.
+            </p>
+
+            <form>
+
+                <!-- Text Inputs -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone">
+
+                    <br><br>
+
+                    <label for="studentid">Student ID:</label>
+                    <input type="text" id="studentid" name="studentid">
+                </fieldset>
+
+
+                <br>
+
+
+                <!-- Radio Buttons -->
+                <fieldset>
+                    <legend>Year in School</legend>
+
+                    <input type="radio" id="freshman" name="year" value="freshman">
+                    <label for="freshman">Freshman</label>
+
+                    <br>
+
+                    <input type="radio" id="sophomore" name="year" value="sophomore">
+                    <label for="sophomore">Sophomore</label>
+
+                    <br>
+
+                    <input type="radio" id="junior" name="year" value="junior">
+                    <label for="junior">Junior</label>
+
+                    <br>
+
+                    <input type="radio" id="senior" name="year" value="senior">
+                    <label for="senior">Senior</label>
+
+                    <br>
+
+                    <input type="radio" id="other" name="year" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+
+                <br>
+
+
+                <!-- Checkboxes -->
+                <fieldset>
+                    <legend>Areas of Interest</legend>
+
+                    <input type="checkbox" id="web" name="interest" value="web">
+                    <label for="web">Web Development</label>
+
+                    <br>
+
+                    <input type="checkbox" id="software" name="interest" value="software">
+                    <label for="software">Software Development</label>
+
+                    <br>
+
+                    <input type="checkbox" id="ai" name="interest" value="ai">
+                    <label for="ai">Artificial Intelligence</label>
+
+                    <br>
+
+                    <input type="checkbox" id="games" name="interest" value="games">
+                    <label for="games">Game Development</label>
+
+                    <br>
+
+                    <input type="checkbox" id="cybersecurity" name="interest" value="cybersecurity">
+                    <label for="cybersecurity">Cybersecurity</label>
+
+                    <br>
+
+                    <input type="checkbox" id="data" name="interest" value="data">
+                    <label for="data">Data Science</label>
+                </fieldset>
+
+
+                <br>
+
+
+                <!-- Dropdown -->
+                <fieldset>
+                    <legend>Programming Experience</legend>
+
+                    <label for="experience">How much programming experience do you have?</label>
+
+                    <select id="experience" name="experience">
+                        <option value="">Select an option</option>
+                        <option value="none">None</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </fieldset>
+
+
+                <br>
+
+
+                <!-- Date Input -->
+                <fieldset>
+                    <legend>Meeting Preferences</legend>
+
+                    <label for="meeting-date">Preferred First Meeting Date:</label>
+                    <input type="date" id="meeting-date" name="meeting-date">
+
+                    <br><br>
+
+                    <label for="meeting-time">Preferred Meeting Time:</label>
+                    <input type="time" id="meeting-time" name="meeting-time">
+                </fieldset>
+
+
+                <br>
+
+
+                <!-- Text Area -->
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="reason">
+                        Why are you interested in joining the club?
+                    </label>
+
+                    <br>
+
+                    <textarea
+                        id="reason"
+                        name="reason"
+                        rows="5"
+                        cols="50"
+                        placeholder="Tell us why you would like to join..."
+                    ></textarea>
+                </fieldset>
+
+
+                <br>
+
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">
+                    I agree to receive information about club meetings and events.
+                </label>
+
+                <br><br>
+
+                <button type="submit">Join the Club</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+
+
+        <!-- Club Audio/Video -->
+        <section>
+            <h2>Club Audio/Video</h2>
+
+            <h3>Club Introduction</h3>
+
+            <audio controls>
+                <source src="ClubSRC/file_example_MP3_700KB.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+            <h3>Club Project Video</h3>
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/wDchsz8nmbo?si=eXtGa-zEikWiV_ET" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </section>
+
+
+        <!-- Script -->
+        <section>
+            <h2>Club Announcement</h2>
+
+            <p id="announcement">
+                Welcome to the Student Computer Science Club!
+            </p>
+
+            <button onclick="showAnnouncement()">
+                Show Club Announcement
+            </button>
+        </section>
+
+    </main>
+
+
+    <footer>
+    </footer>
+
+
+    <script>
+        function showAnnouncement() {
+            document.getElementById("announcement").textContent =
+                "Our next club meeting is Wednesday at 6:00 PM in Room 204!";
+        }
+    </script>
+
+</body>
+</html>
